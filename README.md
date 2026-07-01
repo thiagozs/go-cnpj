@@ -129,3 +129,11 @@ if errors.Is(err, cnpj.ErrInvalidLength) {
 
 - Go Modules
 - Linux, macOS e Windows
+
+## Licença
+
+Este projeto é distribuído sob a Licença MIT. Veja o arquivo [LICENSE](LICENSE) para detalhes.
+
+## Autor
+
+2026, Thiago Zilli Sarmento :heart:
